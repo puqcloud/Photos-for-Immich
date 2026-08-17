@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d091e" />
+      <stop offset="50%" stop-color="#191538" />
+      <stop offset="100%" stop-color="#0a0718" />
+    </linearGradient>
+
+    <!-- Immich Multi-Color Accent Gradients -->
+    <linearGradient id="immichRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff595e" />
+      <stop offset="100%" stop-color="#e63946" />
+    </linearGradient>
+
+    <linearGradient id="immichBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#48cae4" />
+      <stop offset="100%" stop-color="#1982c4" />
+    </linearGradient>
+
+    <linearGradient id="immichYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffca3a" />
+      <stop offset="100%" stop-color="#f77f00" />
+    </linearGradient>
+
+    <linearGradient id="immichGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8ac926" />
+      <stop offset="100%" stop-color="#38b000" />
+    </linearGradient>
+
+    <linearGradient id="immichPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b5179e" />
+      <stop offset="100%" stop-color="#7209b7" />
+    </linearGradient>
+
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7209b7" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#1982c4" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#ff595e" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.75" />
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="45" result="blur" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="url(#bgGrad)" />
+
+  <!-- Ambient Glow Circles -->
+  <circle cx="1020" cy="360" r="340" fill="url(#glowGrad)" filter="url(#glow)" />
+  <circle cx="200" cy="620" r="220" fill="#48cae4" opacity="0.08" filter="url(#glow)" />
+
+  <!-- Abstract Diagonal Light Beams -->
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1.5">
+    <line x1="0" y1="0" x2="1280" y2="720" />
+    <line x1="-200" y1="0" x2="1080" y2="720" />
+    <line x1="200" y1="0" x2="1480" y2="720" />
+    <line x1="400" y1="0" x2="1680" y2="720" />
+  </g>
+
+  <!-- Left Content Area -->
+  <g transform="translate(100, 160)">
+    <!-- Platform Badge -->
+    <g transform="translate(0, 0)">
+      <rect width="210" height="38" rx="19" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1" />
+      <circle cx="20" cy="19" r="6" fill="#8ac926" />
+      <text x="36" y="24" font-family="Ubuntu, system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff" letter-spacing="1">UBUNTU TOUCH</text>
+    </g>
+
+    <!-- Main Title -->
+    <text x="0" y="90" font-family="Ubuntu, system-ui, sans-serif" font-size="54" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Photos
+    </text>
+    <text x="0" y="145" font-family="Ubuntu, system-ui, sans-serif" font-size="34" font-weight="600" fill="#48cae4">
+      for Immich
+    </text>
+
+    <!-- Subtitle / Value Prop -->
+    <text x="0" y="205" font-family="Ubuntu, system-ui, sans-serif" font-size="18" font-weight="400" fill="#e2e8f0" fill-opacity="0.85">
+      Next-generation photo and video backup &amp; gallery client for Immich.
+    </text>
+    <text x="0" y="235" font-family="Ubuntu, system-ui, sans-serif" font-size="18" font-weight="400" fill="#e2e8f0" fill-opacity="0.85">
+      Fast timeline, parallel hashing, video proxy and shared albums.
+    </text>
+
+    <!-- Features Pill Badges -->
+    <g transform="translate(0, 290)">
+      <!-- Pill 1 -->
+      <rect x="0" y="0" width="180" height="42" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1" />
+      <text x="18" y="26" font-family="Ubuntu, system-ui, sans-serif" font-size="15" font-weight="600" fill="#ffffff">☁️ Auto Backup</text>
+      
+      <!-- Pill 2 -->
+      <rect x="195" y="0" width="175" height="42" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1" />
+      <text x="215" y="26" font-family="Ubuntu, system-ui, sans-serif" font-size="15" font-weight="600" fill="#ffffff">📅 Timeline View</text>
+
+      <!-- Pill 3 -->
+      <rect x="385" y="0" width="180" height="42" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1" />
+      <text x="405" y="26" font-family="Ubuntu, system-ui, sans-serif" font-size="15" font-weight="600" fill="#ffffff">🎬 Video Streaming</text>
+    </g>
+  </g>
+
+  <!-- Right Graphic Illustration: Immich Cards & Pinwheel -->
+  <g transform="translate(790, 130)" filter="url(#dropShadow)">
+
+    <!-- Background Photo Card 1 (Rotated right) -->
+    <g transform="translate(60, 40) rotate(7)">
+      <rect width="320" height="390" rx="28" fill="#1e183a" stroke="#ffffff" stroke-opacity="0.15" stroke-width="2" />
+      
+      <!-- Landscape Miniature inside card -->
+      <g transform="translate(20, 20)">
+        <rect width="280" height="230" rx="18" fill="url(#immichPurple)" />
+        <!-- Mountains & Sun -->
+        <circle cx="210" cy="70" r="35" fill="url(#immichYellow)" />
+        <path d="M 0 230 L 70 110 L 150 230 Z" fill="#240046" />
+        <path d="M 100 230 L 190 90 L 280 230 Z" fill="#3c096c" />
+        <path d="M 180 230 L 240 140 L 280 230 Z" fill="#5a189a" />
+      </g>
+      
+      <text x="30" y="285" font-family="Ubuntu, system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Summer Vacation</text>
+      <text x="30" y="310" font-family="Ubuntu, system-ui, sans-serif" font-size="14" font-weight="400" fill="#a0aec0">128 photos • Shared Album</text>
+      <text x="30" y="345" font-family="Ubuntu, system-ui, sans-serif" font-size="13" font-weight="600" fill="#8ac926">✓ Synced with Immich</text>
+    </g>
+
+    <!-- Foreground Photo Card 2 (Rotated left) -->
+    <g transform="translate(0, 70) rotate(-4)">
+      <rect width="330" height="400" rx="28" fill="#120e26" stroke="url(#immichBlue)" stroke-width="2" />
+      
+      <!-- Main Photo Thumbnail -->
+      <g transform="translate(20, 20)">
+        <rect width="290" height="240" rx="18" fill="url(#immichBlue)" />
+        <!-- Landscape Sunset Scene -->
+        <circle cx="90" cy="80" r="40" fill="url(#immichRed)" />
+        <path d="M 0 240 L 90 120 L 190 240 Z" fill="#03045e" />
+        <path d="M 120 240 L 210 100 L 290 240 Z" fill="#0077b6" />
+        
+        <!-- Live Backup Progress Badge overlay -->
+        <g transform="translate(15, 15)">
+          <rect width="130" height="32" rx="16" fill="#0d091e" fill-opacity="0.8" />
+          <circle cx="16" cy="16" r="6" fill="#8ac926" />
+          <text x="30" y="21" font-family="Ubuntu, system-ui, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Live Backup</text>
+        </g>
+      </g>
+
+      <!-- Details in Card -->
+      <text x="30" y="295" font-family="Ubuntu, system-ui, sans-serif" font-size="19" font-weight="700" fill="#ffffff">Camera Roll Upload</text>
+      
+      <!-- Progress Bar -->
+      <g transform="translate(30, 315)">
+        <rect width="270" height="6" rx="3" fill="#ffffff" fill-opacity="0.12" />
+        <rect width="220" height="6" rx="3" fill="url(#immichGreen)" />
+      </g>
+
+      <text x="30" y="345" font-family="Ubuntu, system-ui, sans-serif" font-size="13" font-weight="400" fill="#94a3b8">SHA1 Verified • 4K Video &amp; RAW</text>
+      <text x="30" y="370" font-family="Ubuntu, system-ui, sans-serif" font-size="13" font-weight="700" fill="#48cae4">IMMICH API v1.100+</text>
+    </g>
+
+    <!-- Floating Immich Pinwheel Badge -->
+    <g transform="translate(280, 240)">
+      <circle cx="38" cy="38" r="38" fill="#120e26" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2" filter="url(#dropShadow)" />
+      <!-- Immich 4-petal Pinwheel -->
+      <path d="M 38 18 C 38 28, 28 38, 18 38 C 18 28, 28 18, 38 18 Z" fill="url(#immichRed)" />
+      <path d="M 58 38 C 48 38, 38 28, 38 18 C 48 18, 58 28, 58 38 Z" fill="url(#immichYellow)" />
+      <path d="M 38 58 C 38 48, 48 38, 58 38 C 58 48, 48 58, 38 58 Z" fill="url(#immichGreen)" />
+      <path d="M 18 38 C 28 38, 38 48, 38 58 C 28 58, 18 48, 18 38 Z" fill="url(#immichBlue)" />
+    </g>
+  </g>
+
+</svg>
